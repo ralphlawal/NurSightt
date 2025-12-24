@@ -1,0 +1,7 @@
+{
+  "name": "Nursight",
+  "description": "Nursight is a premier Nigerian predictive analytic music and marketing platform by NexaCore Labs. Spot emerging Afrobeats trends, track marketing shifts, and gain a competitive edge with real-time AI-driven insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
